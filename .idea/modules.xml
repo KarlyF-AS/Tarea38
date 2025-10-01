@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/PSP.iml" filepath="$PROJECT_DIR$/.idea/PSP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tarea11/Tarea11.iml" filepath="$PROJECT_DIR$/Tarea11/Tarea11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tarea2/Tarea2.iml" filepath="$PROJECT_DIR$/Tarea2/Tarea2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tarea3/Tarea3.iml" filepath="$PROJECT_DIR$/Tarea3/Tarea3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tarea6/tarea6.iml" filepath="$PROJECT_DIR$/tarea6/tarea6.iml" />
+    </modules>
+  </component>
+</project>
